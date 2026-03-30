@@ -1,0 +1,44 @@
+name: gestao_rh
+description: "Sistema de Gerenciamento de Funcionários - BMT FlowTime"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.0.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  
+  # Essencial para salvar o PIN e configurações locais
+  shared_preferences: ^2.2.2
+  
+  # Formatação de datas e moedas (R$)
+  intl: ^0.19.0
+  
+  # Gráficos de pizza e barras
+  fl_chart: ^0.66.0
+  
+  # O "Mensageiro": Necessário para conectar no seu servidor Node.js
+  http: ^1.2.1
+  
+  # Para manipulação de arquivos (Relatórios CSV)
+  path_provider: ^2.1.2
+  open_file: ^3.3.0
+  
+  # Mantemos o postgres caso você decida rodar como Windows Desktop no futuro
+  postgres: ^3.0.0 
+  pdf: ^3.12.0
+  printing: ^5.14.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo.png
